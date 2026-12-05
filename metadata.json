@@ -1,0 +1,6 @@
+{
+  "name": "Voltaic Cell Lab",
+  "description": "Interactive working lithium-ion battery cutaway simulator with real-time Li+ intercalation, electron circuit flow, CC/CV charging, thermal physics, and live electrochemical telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
